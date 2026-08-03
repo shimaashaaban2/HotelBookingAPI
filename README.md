@@ -2,6 +2,11 @@
 
 A simple Hotel Booking Management System built with ASP.NET Core Web API.
 
+## Live Demo
+
+🌐 API Swagger Documentation:
+http://hotelbookingapi.runasp.net/swagger/index.html
+
 ## Features
 
 - Hotel Management (CRUD Operations)
@@ -100,6 +105,4 @@ HotelBookingAPI
 
 Developed by Shimaa Shaaban
 
-## License
 
-This project is licensed under the MIT License.
